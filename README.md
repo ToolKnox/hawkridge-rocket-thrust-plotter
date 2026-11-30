@@ -42,3 +42,5 @@ Hawkridge remix note:
 ## Bill of Material
 
 [Bill of Material (web page)](https://toolknox.github.io/hawkridge-rocket-thrust-plotter/bill-of-material.html)
+
+More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=rocket-thrust-plotter)
