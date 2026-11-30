@@ -38,3 +38,7 @@ Hawkridge remix note:
 - `source/upstream/` — curated upstream source mirror snapshot.
 - `printables-upload/` — staged print/CAD package used for the marketplace draft.
 - `BOM.pdf` — clickable Bill of Material PDF.
+
+## Bill of Material
+
+[Bill of Material (web page)](https://toolknox.github.io/hawkridge-rocket-thrust-plotter/bill-of-material.html)
